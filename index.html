@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>فروشگاه سرویس آشپزخانه</title><style>
+body{font-family:Tahoma;background:#f5f5f5;margin:0}header,footer{background:#ff6a00;color:#fff;text-align:center;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:20px}.card{background:#fff;padding:12px;border-radius:10px;box-shadow:0 2px 8px #ccc}button{background:#28a745;color:#fff;border:0;padding:10px;border-radius:6px;width:100%}#cart{position:fixed;left:15px;top:15px;background:red;color:#fff;border-radius:50%;width:42px;height:42px;display:flex;align-items:center;justify-content:center}
+img{width:100%;height:160px;object-fit:cover}
+</style></head><body><div id="cart">0</div><header><h1>فروشگاه سرویس آشپزخانه</h1><p>شماره تماس: <a style="color:white" href="tel:09121964859">09121964859</a></p><p>اینستاگرام: <a style="color:white" target="_blank" href="https://instagram.com/khichen_items">@khichen_items</a></p></header><div class="grid">
+<div class="card"><img src="https://picsum.photos/300/200?1"><h3>سرویس آشپزخانه</h3><p>890,000 تومان</p><button onclick="add()">افزودن</button></div>
+<div class="card"><img src="https://picsum.photos/300/200?2"><h3>رومیزی</h3><p>450,000 تومان</p><button onclick="add()">افزودن</button></div>
+<div class="card"><img src="https://picsum.photos/300/200?3"><h3>پیش‌بند</h3><p>220,000 تومان</p><button onclick="add()">افزودن</button></div>
+</div><footer>تماس: 09121964859 | اینستاگرام: @khichen_items</footer><script>let c=0;function add(){document.getElementById('cart').textContent=++c;alert('به سبد خرید اضافه شد');}</script></body></html>
